@@ -47,7 +47,7 @@ A few projects that reflect the kind of problems I enjoy solving.
 | [**Board Meeting Decisions Tracker**](https://github.com/antalaraj/Board-Meeting-Decisions-Tracker) · [Live app](https://board-meeting-decisions-tracker.streamlit.app/) | Analyses meeting minutes and answers questions about decisions, action items, summaries, and pending proposals using document-grounded retrieval. | Python, Streamlit, Gemini, ChromaDB |
 | [**AuraMed AI**](https://github.com/antalaraj/AuraMed-AI) | A clinical wound-image analysis prototype for segmentation, measurement, healing-stage classification, and mobile-based tracking. | Python, OpenCV, PyTorch, FastAPI, React Native |
 | [**AI Fitness Planner**](https://github.com/antalaraj/AI-Fitness-App) | Generates personalised workout, nutrition, and habit-planning reports with PDF export. | Python, Flask, Groq, JavaScript |
-| [**Personal Portfolio & CMS**](https://github.com/antalaraj/portfolio) · [View portfolio](https://rajantala.vercel.app/) | A full-stack portfolio and custom content-management system for managing profile content and projects. | Next.js, TypeScript, Django REST Framework, PostgreSQL |
+| [**Personal Portfolio & CMS**](https://github.com/antalaraj/portfolio) | A full-stack portfolio and custom content-management system for managing profile content and projects. | Next.js, TypeScript, Django REST Framework, PostgreSQL |
 
 <p align="center">
   <a href="https://github.com/antalaraj?tab=repositories"><strong>Explore all my repositories →</strong></a>
@@ -85,7 +85,8 @@ Contributed to **Luma Assistant**, an AI layer for a farm-management ERP. Work i
 **Frameworks, platforms & tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,django,flask,fastapi, streamlit" alt="React, Next.js, Tailwind CSS, Django, Flask and FastAPI">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,django,flask,fastapi" alt="React, Next.js, Tailwind CSS, Django, Flask and FastAPI">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
   <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini">
   <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq">
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
